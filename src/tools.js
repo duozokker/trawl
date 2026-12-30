@@ -1,5 +1,5 @@
 // The four tools: what an assistant sees, and how a Sonde answer becomes a short record.
-import { parseLink, ReadError } from './links.js';
+import { openShareLink, parseLink, ReadError } from './links.js';
 import { scrape } from './sonde.js';
 
 /** @typedef {import('./links.js').Page} Page */
@@ -54,9 +54,10 @@ export const TOOLS = DEFINITIONS.map(({ properties, ...tool }) => ({
  */
 export async function callTool(name, input, { signal, read = scrape } = {}) {
   const args = checkArguments(name, input);
-  const page = parseLink(args.url);
-  requireKind(name, page);
+  const given = parseLink(args.url);
+  requireKind(name, given);
   const started = Date.now();
+  const page = await openShareLink(given, signal);
 
   const items = name === 'read_post' ? (page.platform === 'tiktok' ? args.comments : 0) : name === 'read_profile' ? 0 : args.limit;
   const address = new URL(page.url);

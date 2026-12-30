@@ -1,6 +1,6 @@
 {
   "name": "trawl-local",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MCP server that reads public social media pages on your own computer: X, TikTok, YouTube, LinkedIn companies and Google Maps reviews. No account, no API key.",
   "keywords": ["mcp", "mcp-server", "claude", "codex", "cursor", "social-media", "tiktok", "youtube", "twitter", "linkedin", "google-maps"],
   "homepage": "https://github.com/duozokker/trawl#readme",

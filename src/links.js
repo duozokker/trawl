@@ -24,8 +24,9 @@ const EXAMPLES = 'https://x.com/NASA, tiktok:@duolingo, https://www.youtube.com/
 /** Pages of x.com that look like an account. */
 const X_PAGES = new Set(['search', 'hashtag', 'explore', 'home', 'i', 'intent', 'share', 'settings', 'messages', 'notifications', 'login']);
 
-/** The id of a place in a Google Maps link. A name alone is a search: Google picks a place, and maybe not the one that was meant. */
-const ONE_PLACE = /[?&](cid=\d|ftid=0x|query_place_id=\w)|place_id:\w|0x[\da-f]+:0x[\da-f]+/i;
+/** A Google Maps link with the id of its place. A name alone is a search: Google picks a place, and maybe not the one that was meant. */
+const ONE_PLACE = /[?&](cid=\d|ftid=0x|query_place_id=\w)|\/maps\/place\/.*(place_id:\w|0x[\da-f]+:0x[\da-f]+)/i;
+const MAPS_SHARE = /^https:\/\/(maps\.app\.goo\.gl|goo\.gl\/maps)\//;
 
 /** @param {string} what @returns {never} */
 const cloud = (what) => {
@@ -75,18 +76,32 @@ const PLATFORMS = [
     }
     return cloud(first === 'in' ? 'LinkedIn people' : 'LinkedIn posts, jobs and search');
   }],
-  [/^((maps\.)?google\.[a-z]{2,3}(\.[a-z]{2})?|maps\.app\.goo\.gl)$/, ([first], url, host) => {
+  [/^((maps\.)?google\.[a-z]{2,3}(\.[a-z]{2})?|(maps\.app\.)?goo\.gl)$/, ([first], url, host) => {
     if (!host.startsWith('maps.') && first !== 'maps') return undefined;
-    if (host !== 'maps.app.goo.gl' && !ONE_PLACE.test(decode(url.href))) {
-      throw new ReadError('This Google Maps link does not name one place, and a search could return the wrong one. Open the place in Google Maps and copy its link from the address bar or the share button.');
-    }
     url.protocol = 'https:';
     url.searchParams.delete('sort');
+    if (!MAPS_SHARE.test(url.href) && !ONE_PLACE.test(decode(url.href))) {
+      throw new ReadError('This Google Maps link does not name one place, and a search could return the wrong one. Open the place in Google Maps and copy its link from the address bar or the share button.');
+    }
     return { platform: 'maps', kind: 'place', url: url.href };
   }],
   [/(^|\.)reddit\.com$|^redd\.it$/, () => cloud('Reddit')],
   [/^instagram\.com$/, () => cloud('Instagram')],
 ];
+
+/**
+ * The page behind a share link of Google Maps. It can be a search or a route, so it is checked like a link somebody gave.
+ * @param {Page} page @param {AbortSignal} [signal] @returns {Promise<Page>}
+ */
+export async function openShareLink(page, signal) {
+  if (!MAPS_SHARE.test(page.url)) return page;
+  const timeout = AbortSignal.timeout(15_000);
+  const answer = await fetch(page.url, { redirect: 'manual', signal: signal ? AbortSignal.any([signal, timeout]) : timeout }).catch(() => undefined);
+  if (!answer) throw new ReadError('Google Maps did not answer. Check the internet connection, then try once more.');
+  const target = answer.headers.get('location');
+  if (!target) throw new ReadError(`Google Maps does not know ${page.url}. Copy the link of the place again.`);
+  return parseLink(target);
+}
 
 /** @param {string} input @returns {URL} */
 function toUrl(input) {
