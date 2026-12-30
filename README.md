@@ -15,7 +15,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/duozokker/trawl/actions/workflows/ci.yml"><img src="https://github.com/duozokker/trawl/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-1f3fff" alt="License: MIT"></a>
   <a href="https://nodejs.org"><img src="https://img.shields.io/badge/Node.js-22_or_newer-1f3fff" alt="Node.js 22 or newer"></a>
   <a href="docs/setup.md"><img src="https://img.shields.io/badge/runs_on-Linux_and_macOS-1f3fff" alt="Runs on Linux and macOS"></a>
