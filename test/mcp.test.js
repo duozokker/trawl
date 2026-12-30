@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { mkdtemp, readdir, rm } from 'node:fs/promises';
+import { mkdtemp, readdir, readFile, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { after, test } from 'node:test';
@@ -7,6 +7,7 @@ import { fileURLToPath } from 'node:url';
 import { Client } from '@modelcontextprotocol/client';
 import { StdioClientTransport } from '@modelcontextprotocol/client/stdio';
 import { install } from '../src/sonde.js';
+import { VERSION } from '../src/version.js';
 
 const dir = await mkdtemp(join(tmpdir(), 'trawl-local-test-'));
 after(() => rm(dir, { recursive: true, force: true }));
@@ -34,6 +35,12 @@ test('the official MCP client can use the server', async () => {
     assert.match((await call('read_profile', { url: 'x:@nasa' })).text, /TRAWL_LOCAL_SONDE names \/nonexistent\/sonde/);
   } finally {
     await client.close();
+  }
+});
+
+test('every file names the same version', async () => {
+  for (const file of ['../package.json', '../package-lock.json', '../.claude-plugin/plugin.json']) {
+    assert.equal(JSON.parse(await readFile(new URL(file, import.meta.url), 'utf8')).version, VERSION, file);
   }
 });
 
