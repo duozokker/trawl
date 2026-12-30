@@ -1,0 +1,354 @@
+{
+ "xPost": {
+  "status": 200,
+  "challenge": {
+   "kind": "none"
+  },
+  "page": {
+   "records": [
+    {
+     "fields": {
+      "author": "NASA",
+      "author_url": "https://x.com/NASA",
+      "comments": 209,
+      "handle": "NASA",
+      "kind": "post",
+      "lang": "en",
+      "likes": 7869,
+      "media": [
+       {
+        "type": "image",
+        "url": "https://pbs.twimg.com/media/HautwNzWEAEtHnG.jpg"
+       }
+      ],
+      "shares": 1180,
+      "views": 943395
+     },
+     "published_date": "2026-12-29T20:30:00Z",
+     "text": "Shine bright, baby stars. 🌟\n\nThis star cluster imaged by @NASAWebb is located 200,000 light-years from Earth. Webb’s Mid-Infrared Instrument helps us see through blankets of gas and dust, revealing young stars underneath.",
+     "title": "NASA: Shine bright, baby stars. 🌟",
+     "topic": "post",
+     "url": "https://x.com/NASA/status/2138009661886365950"
+    }
+   ]
+  }
+ },
+ "xProfile": {
+  "status": 200,
+  "challenge": {
+   "kind": "none"
+  },
+  "page": {
+   "records": [
+    {
+     "fields": {
+      "followers": 92015949,
+      "following": 115,
+      "handle": "NASA",
+      "joined": "2007-12-19T20:20:32Z",
+      "kind": "account",
+      "location": "Pale Blue Dot",
+      "posts": 74727,
+      "verified": true,
+      "website": "http://www.nasa.gov/"
+     },
+     "published_date": null,
+     "text": "Making the seemingly impossible, possible. ✨",
+     "title": "NASA",
+     "topic": "general",
+     "url": "https://x.com/NASA"
+    }
+   ]
+  }
+ },
+ "youtubePost": {
+  "status": 200,
+  "challenge": {
+   "kind": "none"
+  },
+  "page": {
+   "records": [
+    {
+     "fields": {
+      "author": "NASA",
+      "author_url": "https://www.youtube.com/@NASA",
+      "followers": 15200000,
+      "handle": "NASA",
+      "kind": "video",
+      "likes": 2477,
+      "views": 100854
+     },
+     "published_date": "2026-12-28",
+     "text": "40% of the world’s nations have signed the Artemis Accords, the first set of practical principles aimed at enhancing transparency, safety, and coordination among nations as they explore the Moon, Mars, and beyond.\n\nIn 2026, NASA gave each of our Artemis Accords partners the opportunity to take our 10 principles, including sharing scientific data, interoperability, and debris mitigation around and on the Moon, and put them into practice on our Moon Base.\n\nNASA heads into 2027 with 79 Artemis Accords signatories—and together, we are building the path to astronauts living and working on another world.\n\nLearn more about the Artemis Accords: https://www.nasa.gov/artemis-accords/\nLearn more about NASA's Moon Base: https://www.nasa.gov/moonbase/\n\n## Transcript\n\nNot loaded: YouTube gives captions only to residential addresses.",
+     "title": "Artemis Accords: Building a Moon Base",
+     "topic": "post",
+     "url": "https://www.youtube.com/watch?v=rM0njdphTL8"
+    }
+   ]
+  }
+ },
+ "youtubePosts": {
+  "status": 200,
+  "challenge": {
+   "kind": "none"
+  },
+  "page": {
+   "records": [
+    {
+     "fields": {
+      "followers": 15200000,
+      "handle": "NASA",
+      "joined": "2008-06-03",
+      "kind": "channel",
+      "posts": 6225,
+      "verified": true,
+      "views": 1152707671
+     },
+     "published_date": null,
+     "text": "NASA's mission is to pioneer the future in space exploration, scientific discovery, and aeronautics research.\r\n\r\nTo do that, we have worked around the world—and off it—for more than 60 years, searching for answers to fundamental questions about our place in the universe. We're exploring space and discovering Earth. Join us on this exciting and important journey.\n\nLinks:\n\n- nasa.gov: nasa.gov\n- Instagram: instagram.com/nasa\n- Threads: threads.com/@nasa\n- Facebook: facebook.com/NASA\n- Flickr: flickr.com/photos/nasahqphoto\n- X: x.com/nasa\n- Commenting Policy: nasa.gov/nasa-policies-and-guidelines-for-digital-and-social-media",
+     "title": "NASA",
+     "topic": "general",
+     "url": "https://www.youtube.com/@NASA"
+    },
+    {
+     "fields": {
+      "author": "NASA",
+      "author_url": "https://www.youtube.com/@NASA",
+      "duration_s": 130,
+      "handle": "NASA",
+      "kind": "video",
+      "likes": 2477,
+      "views": 100854
+     },
+     "published_date": "2026-12-28T21:03:12Z",
+     "text": "40% of the world’s nations have signed the Artemis Accords, the first set of practical principles aimed at enhancing transparency, safety, and coordination among nations as they explore the Moon, Mars, and beyond.\n\nIn 2026, NASA gave each of our Artemis Accords partners the opportunity to take our 10 principles, including sharing scientific data, interoperability, and debris mitigation around and on the Moon, and put them into practice on our Moon Base.\n\nNASA heads into 2027 with 79 Artemis Accords signatories—and together, we are building the path to astronauts living and working on another world.\n\nLearn more about the Artemis Accords: https://www.nasa.gov/artemis-accords/\nLearn more about NASA's Moon Base: https://www.nasa.gov/moonbase/",
+     "title": "Artemis Accords: Building a Moon Base",
+     "topic": "post",
+     "url": "https://www.youtube.com/watch?v=rM0njdphTL8"
+    },
+    {
+     "fields": {
+      "author": "NASA",
+      "author_url": "https://www.youtube.com/@NASA",
+      "duration_s": 145,
+      "handle": "NASA",
+      "kind": "video",
+      "likes": 4530,
+      "views": 240764
+     },
+     "published_date": "2026-12-22T18:50:34Z",
+     "text": "As 2026 comes to a close, NASA reflects on a year defined by ignition, innovation, and exploration. Across Earth, the Moon, and deep space, we continued advancing America's leadership in space while inspiring the next generation of explorers. ",
+     "title": "NASA: Best of 2026",
+     "topic": "post",
+     "url": "https://www.youtube.com/watch?v=blvm-NcYuoA"
+    }
+   ]
+  }
+ },
+ "linkedinCompany": {
+  "status": 200,
+  "challenge": {
+   "kind": "none"
+  },
+  "page": {
+   "records": [
+    {
+     "fields": {
+      "address": "15010 NE 36th Street  Microsoft Campus ",
+      "city": "Redmond",
+      "country": "US",
+      "employees": 1,
+      "followers": 922789,
+      "handle": "microsoft-developers",
+      "headline": "Welcome to a community built for passionate developers.",
+      "industry": "Software Development",
+      "kind": "company",
+      "location": "Redmond, WA",
+      "postal_code": "98052",
+      "website": "https://blogs.microsoft.com/blog/2026/06/02/microsoft-build-2026-be-yourself-at-work/"
+     },
+     "published_date": null,
+     "text": "Dive into the biggest news from Microsoft Build and learn how to start building with it today 👇\n\nCompany size: 10,001+ employees",
+     "title": "Microsoft Developer",
+     "topic": "general",
+     "url": "https://www.linkedin.com/showcase/microsoft-developers/"
+    }
+   ]
+  }
+ },
+ "tiktokComments": {
+  "status": 200,
+  "challenge": {
+   "kind": "none"
+  },
+  "page": {
+   "records": [
+    {
+     "fields": {
+      "author": "Duolingo",
+      "author_url": "https://www.tiktok.com/@duolingo",
+      "comments": 108,
+      "duration_s": 32,
+      "handle": "duolingo",
+      "kind": "video",
+      "lang": "en",
+      "likes": 2318,
+      "shares": 465,
+      "transcript": "ko",
+      "views": 20600
+     },
+     "published_date": "2026-12-30T01:49:10Z",
+     "text": "doomsday lesson #1: all shall kneel before doctor duo see Marvel Studios’ #AvengersDoomsday in theaters now!\n\n## Transcript\n\nwabbing wabbing wabbing webeng webeng webeng webeng 와 삥 와 삥 와 삥 와 삥",
+     "title": "duolingo: doomsday lesson #1: all shall kneel before doctor duo see Marvel Studios’ #AvengersDoomsday in theat…",
+     "topic": "post",
+     "url": "https://www.tiktok.com/@duolingo/video/7724908160326110478"
+    },
+    {
+     "fields": {
+      "author": "Made Up",
+      "author_url": "https://www.tiktok.com/@madeup",
+      "handle": "madeup",
+      "likes": 3,
+      "parent_url": "https://www.tiktok.com/@duolingo/video/7724908160326110478",
+      "replies": 0
+     },
+     "published_date": "2026-12-30T09:20:55Z",
+     "text": "First comment",
+     "title": "Made Up: First comment",
+     "topic": "post",
+     "url": "https://www.tiktok.com/@duolingo/video/7724908160326110478?share_comment_id=3"
+    },
+    {
+     "fields": {
+      "author": "Made Up",
+      "author_url": "https://www.tiktok.com/@madeup",
+      "handle": "madeup",
+      "likes": 17,
+      "parent_url": "https://www.tiktok.com/@duolingo/video/7724908160326110478",
+      "replies": 0
+     },
+     "published_date": "2026-12-30T09:20:55Z",
+     "text": "Second comment",
+     "title": "Made Up: Second comment",
+     "topic": "post",
+     "url": "https://www.tiktok.com/@duolingo/video/7724908160326110478?share_comment_id=17"
+    },
+    {
+     "fields": {
+      "author": "Made Up",
+      "author_url": "https://www.tiktok.com/@madeup",
+      "handle": "madeup",
+      "likes": 17,
+      "parent_url": "https://www.tiktok.com/@duolingo/video/7724908160326110478",
+      "replies": 0
+     },
+     "published_date": "2026-12-30T09:20:55Z",
+     "text": "Second comment",
+     "title": "Made Up: Second comment",
+     "topic": "post",
+     "url": "https://www.tiktok.com/@duolingo/video/7724908160326110478?share_comment_id=17"
+    }
+   ]
+  }
+ },
+ "mapsReviews": {
+  "status": 200,
+  "challenge": {
+   "kind": "none"
+  },
+  "page": {
+   "records": [
+    {
+     "fields": {
+      "address": "Av. Gustave Eiffel, 75007 Paris, France",
+      "category": "Historical landmark, Monument, Tourist attraction",
+      "city": "Paris",
+      "country": "FR",
+      "hours": [
+       "Wednesday 9 am–12 am",
+       "Thursday 9 am–8 pm",
+       "Friday 9 am–12 am",
+       "Saturday 9 am–12 am",
+       "Sunday 9 am–12 am",
+       "Monday 9 am–12 am",
+       "Tuesday 9 am–12 am"
+      ],
+      "lat": 48.858370099999995,
+      "lon": 2.2944812999999997,
+      "postal_code": "75007",
+      "rating": 4.7,
+      "reviews": 502476,
+      "website": "https://www.toureiffel.paris/fr"
+     },
+     "published_date": null,
+     "text": "Gustave Eiffel's iconic, wrought-iron 1889 tower, with steps and elevators to observation decks.",
+     "title": "Eiffel Tower",
+     "topic": "place",
+     "url": "https://www.google.com/maps?cid=10222232094831998944"
+    },
+    {
+     "fields": {
+      "author": "Made Up",
+      "parent_url": "https://www.google.com/maps?cid=10222232094831998944",
+      "rating": 1,
+      "owner_reply": "We are sorry."
+     },
+     "published_date": "2026-12-12T19:29:32Z",
+     "text": "Long queue.",
+     "title": "1 of 5 stars",
+     "topic": "post",
+     "url": "https://www.google.com/maps/reviews/1"
+    },
+    {
+     "fields": {
+      "author": "Made Up",
+      "parent_url": "https://www.google.com/maps?cid=10222232094831998944",
+      "rating": 2
+     },
+     "published_date": "2026-12-12T19:29:32Z",
+     "text": "",
+     "title": "2 of 5 stars",
+     "topic": "post",
+     "url": "https://www.google.com/maps/reviews/2"
+    }
+   ]
+  }
+ },
+ "linkedinRefused": {
+  "status": 999,
+  "challenge": {
+   "kind": "refused"
+  },
+  "page": {}
+ },
+ "xMissing": {
+  "status": 200,
+  "challenge": {
+   "kind": "empty_spa_shell"
+  },
+  "page": {}
+ },
+ "youtubeMissing": {
+  "status": 404,
+  "challenge": {
+   "kind": "none"
+  },
+  "page": {}
+ },
+ "errorPage": {
+  "status": 404,
+  "challenge": {
+   "kind": "none"
+  },
+  "page": {
+   "records": [
+    {
+     "title": "Not Found",
+     "topic": "general",
+     "text": "",
+     "fields": {}
+    }
+   ]
+  }
+ }
+}

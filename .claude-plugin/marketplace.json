@@ -1,0 +1,12 @@
+{
+  "name": "trawl",
+  "description": "Trawl Local: read public social media pages on your own computer.",
+  "owner": { "name": "Trawl", "url": "https://trawlmcp.com" },
+  "plugins": [
+    {
+      "name": "trawl-local",
+      "source": "./",
+      "description": "The Trawl Local MCP server and four skills. No account, no API key."
+    }
+  ]
+}

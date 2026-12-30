@@ -1,0 +1,13 @@
+{
+  "name": "trawl-local",
+  "displayName": "Trawl Local",
+  "version": "1.0.0",
+  "description": "Read public X, TikTok and YouTube pages, LinkedIn companies and Google Maps reviews on your own computer.",
+  "author": { "name": "Trawl", "url": "https://trawlmcp.com" },
+  "homepage": "https://github.com/duozokker/trawl",
+  "repository": "https://github.com/duozokker/trawl",
+  "license": "MIT",
+  "mcpServers": {
+    "trawl-local": { "command": "node", "args": ["${CLAUDE_PLUGIN_ROOT}/src/cli.js", "mcp"] }
+  }
+}
