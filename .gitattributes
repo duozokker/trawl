@@ -1,0 +1,2 @@
+# The pictures of the README are not part of an installation (install.sh downloads the archive of main).
+/docs/media export-ignore
