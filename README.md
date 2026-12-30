@@ -7,10 +7,10 @@
 </picture>
 </p>
 
-<h1 align="center">Let your AI assistant read public social pages</h1>
+<h1 align="center">Public social pages for your AI assistant</h1>
 
 <p align="center">
-  Trawl Local is an MCP server on your own computer. With it, Claude, Codex, Cursor and other assistants<br>
+  Trawl Local is an MCP server on your own computer. With it, Claude, Codex, Cursor and other assistants
   read public pages of X, TikTok, YouTube, LinkedIn companies and Google Maps.
 </p>
 
@@ -110,30 +110,33 @@ Each takes a `url`: a link, or a short form such as `x:@nasa`, `tiktok:@nasa`, `
 [Trawl Cloud](https://trawlmcp.com) is our hosted service, with a small free plan and paid plans. It reads what Trawl Local does not.
 
 | | Trawl Local | Trawl Cloud |
-|---|---|---|
-| One X post or X account | Yes | Yes |
-| TikTok: video, comments, account, its newest videos | Yes | Yes |
-| YouTube: video, channel, its newest videos | Yes | Yes |
-| YouTube transcripts | Only if YouTube gives them to your connection. Our test server got none | Yes |
-| LinkedIn company page | Yes | Yes |
-| Google Maps reviews of a place | Yes | Yes |
-| Posts of an X account or a LinkedIn company | No | Yes |
-| Comments on X and YouTube | No | Yes |
-| Reddit, Instagram, LinkedIn people and posts | No | Yes |
-| Search for posts, jobs and places | No | Yes |
-| Many reads in a row | Platforms slow down your address | Reads run on our servers |
+|---|:---:|:---:|
+| X: one post, an account | ✓ | ✓ |
+| TikTok: a video, its comments, an account and its newest videos | ✓ | ✓ |
+| YouTube: a video, a channel and its newest videos | ✓ | ✓ |
+| YouTube: transcripts | Not always | ✓ |
+| LinkedIn: a company page | ✓ | ✓ |
+| Google Maps: the reviews of a place | ✓ | ✓ |
+| Posts of an X account or a LinkedIn company | No | ✓ |
+| Comments on X and YouTube | No | ✓ |
+| Reddit, Instagram, LinkedIn people and posts | No | ✓ |
+| Search for posts, jobs and places | No | ✓ |
+| Runs on | Your computer | Our servers |
 | Account | None | Needed |
 | Price | Free, MIT license | Free plan, then [paid plans](https://trawlmcp.com/pricing) |
 
-If you ask for something in the lower half, the tool says so and tells your assistant once how to connect the cloud. Everything
+Trawl Local gets a YouTube transcript only if YouTube gives it to your connection. Our test server got none. And if you read many
+pages in a row, the platforms slow down your address.
+
+If you ask for something that only the cloud reads, the tool says so and tells your assistant once how to connect it. Everything
 else keeps working without it.
 
 <p align="center">
-<a href="https://github.com/duozokker/trawl/blob/media/trawl-cloud-film.mp4"><img src="docs/media/cloud-film.webp" alt="A still from the film with a play sign: Seven platforms. Google Maps, Reddit, Instagram, X, YouTube, TikTok and LinkedIn." width="480"></a>
+<a href="https://github.com/duozokker/trawl/raw/media/trawl-cloud-film.mp4"><img src="docs/media/cloud-film.webp" alt="A still from the film with a play sign: Seven platforms. Google Maps, Reddit, Instagram, X, YouTube, TikTok and LinkedIn." width="480"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/duozokker/trawl/blob/media/trawl-cloud-film.mp4">Watch Trawl Cloud in Claude</a>, 40 seconds, with sample data.
+  <a href="https://github.com/duozokker/trawl/raw/media/trawl-cloud-film.mp4">Watch Trawl Cloud in Claude</a>, 40 seconds, with sample data. It downloads as a video file.
 </p>
 
 ## How it works
